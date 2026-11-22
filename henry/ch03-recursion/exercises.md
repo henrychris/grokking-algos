@@ -1,0 +1,3 @@
+- 3.1. greet() tracks a variable with a value: 'Maggie'. greet() calls greet2(), which also tracks a variable with a value: 'Maggie'.
+- 3.2. it eventually reaches the call stack limit and crashes or the computer runs out of memory and crashes.
+- 
